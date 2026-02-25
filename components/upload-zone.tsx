@@ -63,7 +63,7 @@ export default function UploadZone({ onUploadStart, onUploadComplete, setFileNam
         } catch (e) {
           // If response isn't JSON, use status text
           if (analyzeResponse.status === 401) {
-            errorMessage = 'API authentication failed. Please ensure OpenAI API key is set.'
+            errorMessage = 'API authentication failed. Please ensure r key is set.'
           } else if (analyzeResponse.status === 429) {
             errorMessage = 'Rate limit exceeded. Please try again in a moment.'
           } else if (analyzeResponse.status === 500) {
@@ -76,7 +76,7 @@ export default function UploadZone({ onUploadStart, onUploadComplete, setFileNam
       setUploadProgress(100)
 
       const roastData = await analyzeResponse.json()
-      
+
       if (!roastData || !roastData.sections) {
         throw new Error('Invalid response format from analysis')
       }
@@ -124,11 +124,10 @@ export default function UploadZone({ onUploadStart, onUploadComplete, setFileNam
           onDragOver={handleDragOver}
           onDragLeave={handleDragLeave}
           onDrop={handleDrop}
-          className={`relative rounded-3xl p-16 sm:p-24 transition-all duration-300 cursor-pointer group border-2 border-dashed ${
-            isDragging
+          className={`relative rounded-3xl p-16 sm:p-24 transition-all duration-300 cursor-pointer group border-2 border-dashed ${isDragging
               ? 'border-primary/80 bg-primary/12 shadow-2xl scale-105'
               : 'border-border/40 hover:border-primary/50 hover:bg-primary/5'
-          } ${isUploading ? 'opacity-50 cursor-not-allowed' : ''}`}
+            } ${isUploading ? 'opacity-50 cursor-not-allowed' : ''}`}
         >
           <input
             type="file"
@@ -140,11 +139,10 @@ export default function UploadZone({ onUploadStart, onUploadComplete, setFileNam
           />
 
           <label htmlFor="file-input" className="flex flex-col items-center justify-center gap-8 cursor-pointer">
-            <div className={`w-24 h-24 rounded-2xl flex items-center justify-center transition-all duration-300 ${
-              isDragging
+            <div className={`w-24 h-24 rounded-2xl flex items-center justify-center transition-all duration-300 ${isDragging
                 ? 'bg-primary/40 scale-125'
                 : 'bg-gradient-to-br from-primary/25 to-secondary/15 group-hover:from-primary/35'
-            }`}>
+              }`}>
               <Upload className={`transition-all duration-300 ${isDragging ? 'w-12 h-12 text-primary scale-150' : 'w-12 h-12 text-primary'}`} strokeWidth={1.5} />
             </div>
 

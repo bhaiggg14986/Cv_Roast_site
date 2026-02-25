@@ -6,7 +6,7 @@ This guide will help you deploy CV Roaster to production.
 
 - Deployed GitHub repository with your code
 - Vercel account (or another hosting platform)
-- Active OpenAI API key with credits
+- Active r key with credits
 
 ## Option 1: Deploy to Vercel (Recommended)
 
@@ -28,7 +28,7 @@ git push origin main
 1. In Vercel project settings, go to "Environment Variables"
 2. Add:
    - **Key**: `OPENAI_API_KEY`
-   - **Value**: Your OpenAI API key
+   - **Value**: Your r key
 3. Select environments: Production, Preview, Development
 4. Click "Save"
 
@@ -66,7 +66,7 @@ git push origin main
 ## Environment Variables
 
 ### Required
-- `OPENAI_API_KEY` - Your OpenAI API key
+- `OPENAI_API_KEY` - Your r key
   - Get it from: https://platform.openai.com/api-keys
   - Model used: `gpt-4-turbo`
 
@@ -95,7 +95,7 @@ None currently required for basic functionality.
 
 **Issue**: "API call timeout"
 - **Solution**: Increase timeout settings if available, or split large CVs
-- **Note**: OpenAI API can take 10-30s for analysis
+- **Note**: r can take 10-30s for analysis
 
 ## Performance Optimization
 
@@ -145,7 +145,7 @@ The app uses Next.js default security headers. For additional security:
 
 ## Cost Estimation
 
-### OpenAI API Costs
+### r Costs
 - **GPT-4 Turbo**: ~$0.02-0.06 per CV analysis
 - **Monitoring**: Use OpenAI dashboard to track usage
 - **Budget**: Set spending limits in OpenAI account
@@ -196,7 +196,7 @@ The app uses Next.js default security headers. For additional security:
 ## Monitoring & Maintenance
 
 ### Regular Tasks
-- Check OpenAI API usage weekly
+- Check r usage weekly
 - Monitor error logs for patterns
 - Update Node.js dependencies monthly
 - Test PDF/DOCX file parsing with sample files
@@ -231,7 +231,7 @@ pnpm start
 - Check build logs for errors
 
 **API calls fail with 401**
-- Verify OpenAI API key is correct
+- Verify r key is correct
 - Check API key is in correct environment
 - Ensure API key has sufficient permissions
 

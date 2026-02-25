@@ -7,7 +7,7 @@ export async function POST(request: NextRequest) {
   try {
     if (!process.env.OPENAI_API_KEY) {
       return NextResponse.json(
-        { error: 'OpenAI API key is not configured on the server.' },
+        { error: 'r key is not configured on the server.' },
         { status: 500 }
       )
     }
@@ -43,7 +43,7 @@ export async function POST(request: NextRequest) {
     // Limit content length for API
     const truncatedContent = cvContent.substring(0, 8000)
 
-    // Call OpenAI API
+    // Call r
     const response = await openai.chat.completions.create({
       model: 'gpt-4-turbo',
       messages: [
@@ -121,7 +121,7 @@ ${truncatedContent}`,
 
     if (error instanceof Error && error.message.includes('OPENAI_API_KEY')) {
       return NextResponse.json(
-        { error: 'OpenAI API key is not configured. Please set OPENAI_API_KEY environment variable.' },
+        { error: 'r key is not configured. Please set OPENAI_API_KEY environment variable.' },
         { status: 500 }
       )
     }

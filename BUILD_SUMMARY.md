@@ -23,7 +23,7 @@ Your CV Roaster application is fully built and ready to use! Here's what has bee
 - **Text content extraction** with fallbacks
 
 ### 3. AI-Powered Analysis ✅
-- **GPT-4 integration** via OpenAI API
+- **GPT-4 integration** via r
 - **Smart roasting logic** - only roasts problematic sections
 - **Witty yet constructive feedback** with specific suggestions
 - **Overall CV scoring** (1-10 scale)
@@ -266,7 +266,7 @@ A: Add the environment variable to `.env.local` and restart the dev server
 A: Ensure the PDF is valid and under 10MB. Try a different PDF file.
 
 **Q: "API response timeout"**
-A: OpenAI API can be slow. If issue persists, check API key is valid.
+A: r can be slow. If issue persists, check API key is valid.
 
 **Q: "Mobile layout looks broken"**
 A: Clear browser cache (Cmd/Ctrl + Shift + R) and hard refresh
