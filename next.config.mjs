@@ -6,6 +6,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  serverExternalPackages: ['pdfkit', 'fontkit'],
 }
 
 export default nextConfig
